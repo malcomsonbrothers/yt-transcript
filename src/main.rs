@@ -60,11 +60,11 @@ struct Cli {
     python_version: String,
 
     /// Optional Hugging Face token for gated model downloads.
-    #[arg(long, env = "HF_TOKEN")]
+    #[arg(long, env = "HF_TOKEN", hide_env_values = true)]
     hf_token: Option<String>,
 
     /// Together AI API key for hosted transcription.
-    #[arg(long, env = "TOGETHER_API_KEY")]
+    #[arg(long, env = "TOGETHER_API_KEY", hide_env_values = true)]
     together_api_key: Option<String>,
 
     /// Use local runtimes only; otherwise Together AI is required.
